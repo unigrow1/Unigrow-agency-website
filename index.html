@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Unigrow Agency supplies laboratory consumables in Chennai. Quality supplies, trusted results. Contact us for product enquiries and catalogue.">
+<title>Unigrow Agency | Laboratory Consumables</title>
+<style>
+:root{--navy:#123b68;--blue:#1676bd;--sky:#eaf5fc;--ink:#1e2b39;--muted:#637487;--white:#fff;--line:#dce8f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+.wrap{max-width:1150px;margin:auto;padding:0 22px}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
+.logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#1688cf,#123b68);display:grid;place-items:center;color:white;font-weight:800;font-size:18px}
+.brand strong{display:block;font-size:21px;letter-spacing:1px;line-height:1.1}.brand small{font-size:11px;letter-spacing:1.5px;color:var(--muted)}
+nav{display:flex;gap:24px;align-items:center}nav a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}nav a:hover{color:var(--blue)}
+.btn{display:inline-block;background:var(--blue);color:white!important;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700;border:0}
+.btn.outline{background:transparent;border:1px solid var(--blue);color:var(--blue)!important}
+.hero{background:linear-gradient(115deg,#eff8ff 0%,#fff 65%);padding:75px 0 65px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}
+.kicker{color:var(--blue);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(36px,5vw,58px);line-height:1.12;color:var(--navy);margin:15px 0 20px;letter-spacing:-1.5px}
+.hero p{font-size:18px;color:var(--muted);max-width:570px;margin-bottom:28px}
+.hero-art{background:linear-gradient(145deg,#d7efff,#f7fbff);border-radius:24px;min-height:330px;display:flex;align-items:center;justify-content:center;padding:25px;position:relative}
+.lab-icon{width:190px;height:220px;border:8px solid #fff;border-radius:28px 28px 50px 50px;background:linear-gradient(180deg,#ffffff 0 35%,#75c6ed 36% 100%);box-shadow:0 20px 45px #123b6820;position:relative;transform:rotate(-7deg)}
+.lab-icon:before{content:"";position:absolute;width:80px;height:38px;background:#1676bd;border-radius:8px 8px 3px 3px;top:-35px;left:47px}
+.lab-icon:after{content:"UNIGROW";position:absolute;top:95px;left:25px;color:#123b68;font-weight:800;font-size:18px;transform:rotate(7deg)}
+.floating{position:absolute;background:white;padding:13px 18px;border-radius:12px;box-shadow:0 10px 30px #123b6818;font-weight:700;color:var(--navy)}
+.f1{top:35px;left:20px}.f2{bottom:30px;right:18px}
+section{padding:68px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.section-head h2{font-size:34px;color:var(--navy);margin:8px 0}.section-head p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid var(--line);border-radius:15px;padding:24px;background:#fff;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 35px #123b6810}
+.card-icon{width:58px;height:58px;background:var(--sky);border-radius:14px;display:grid;place-items:center;font-size:28px;margin-bottom:18px}
+.card h3{color:var(--navy);margin:0 0 8px}.card p{color:var(--muted);font-size:14px;margin:0}
+.about{background:#f5f9fc}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.about h2{font-size:35px;color:var(--navy);line-height:1.2}.about p{color:var(--muted)}.points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}.point{background:#fff;padding:14px;border-radius:10px;font-weight:700;color:var(--navy);font-size:14px}
+.cta{background:var(--navy);color:white;border-radius:20px;padding:38px;text-align:center}.cta h2{font-size:32px;margin:0 0 10px}.cta p{color:#d3e5f5;margin:0 0 24px}.cta .btn{background:#fff;color:var(--navy)!important}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.contact-box{padding:26px;border:1px solid var(--line);border-radius:14px}.contact-box h3{color:var(--navy);margin-top:0}.contact-box p{color:var(--muted)}
+footer{background:#0c2d4e;color:#d4e4f1;padding:30px 0;font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.wa{position:fixed;right:18px;bottom:18px;background:#168c55;color:white;text-decoration:none;padding:14px 18px;border-radius:30px;font-weight:700;box-shadow:0 8px 22px #0002;z-index:6}
+@media(max-width:800px){nav{gap:12px}nav a:not(.btn){display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:50px 0}.hero-art{min-height:260px}.cards{grid-template-columns:1fr 1fr}.about-grid{gap:20px}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.nav{height:68px}.brand strong{font-size:18px}.hero p{font-size:16px}.points{grid-template-columns:1fr 1fr}.cta{padding:28px 20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><div class="logo">UG</div><div><strong>UNIGROW AGENCY</strong><small>LABORATORY CONSUMABLES</small></div></a>
+<nav><a href="#products">Products</a><a href="#about">About Us</a><a href="#contact">Contact</a><a class="btn" href="#contact">Enquire Now</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="kicker">Your laboratory supply partner</div><h1>Quality Supplies.<br>Trusted Results.</h1>
+<p>Reliable laboratory consumables for diagnostic laboratories, healthcare institutions and distribution partners.</p>
+<a class="btn" href="#products">Explore Products</a> <a class="btn outline" href="#contact">Get in Touch</a>
+</div>
+<div class="hero-art"><div class="floating f1">Reliable supply</div><div class="lab-icon"></div><div class="floating f2">Lab essentials, made easy</div></div>
+</div></section>
+<section id="products"><div class="wrap"><div class="section-head"><div class="kicker">Our product range</div><h2>Laboratory essentials</h2><p>We supply a range of quality consumables. Contact us for availability, brands and product specifications.</p></div>
+<div class="cards">
+<div class="card"><div class="card-icon">🧪</div><h3>Blood Collection Tubes</h3><p>Vacuum blood collection tubes in different types and sizes for laboratory use.</p></div>
+<div class="card"><div class="card-icon">💉</div><h3>Syringes & Needles</h3><p>Everyday clinical and laboratory collection essentials from selected suppliers.</p></div>
+<div class="card"><div class="card-icon">🧫</div><h3>Urine Containers</h3><p>Sample collection containers and related specimen handling products.</p></div>
+<div class="card"><div class="card-icon">🔬</div><h3>Slides & Lab Plastics</h3><p>Microscope slides, pipette tips and other laboratory plastic consumables.</p></div>
+<div class="card"><div class="card-icon">🩹</div><h3>Medical Consumables</h3><p>Swabs, cotton, bandages, masks and selected medical disposables.</p></div>
+<div class="card"><div class="card-icon">📦</div><h3>General Lab Supplies</h3><p>Useful day-to-day consumables for diagnostic and laboratory operations.</p></div>
+</div></div></section>
+<section class="about" id="about"><div class="wrap about-grid"><div><div class="kicker">About Unigrow</div><h2>Supporting laboratories with dependable supplies</h2><p>UNIGROW AGENCY is a laboratory consumables distribution business based in Chennai, focused on supplying essential products and building dependable customer relationships.</p><p>Our goal is to make sourcing laboratory essentials straightforward through responsive service and a practical product range.</p></div>
+<div class="points"><div class="point">✓ Quality-focused sourcing</div><div class="point">✓ Responsive customer service</div><div class="point">✓ Wide range of essentials</div><div class="point">✓ Chennai-based distribution</div></div></div></section>
+<section><div class="wrap"><div class="cta"><h2>Looking for laboratory supplies?</h2><p>Send us your product enquiry or request our catalogue.</p><a class="btn" href="mailto:unigrowagency@zohomail.in?subject=Product%20Enquiry%20-%20Unigrow%20Agency">Send Product Enquiry</a></div></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><div class="kicker">Contact us</div><h2>We’re here to help</h2><p>Reach out for product details, availability and business enquiries.</p></div>
+<div class="contact-grid"><div class="contact-box"><h3>UNIGROW AGENCY</h3><p><strong>Address</strong><br>No 1A, Kamatchi Nagar Main Road,<br>Anakaputhur, Chennai – 600070, Tamil Nadu, India</p><p><strong>Email</strong><br><a href="mailto:unigrowagency@zohomail.in">unigrowagency@zohomail.in</a></p></div>
+<div class="contact-box"><h3>Product & Business Enquiries</h3><p>Tell us which products or brands you are looking for. We’ll get back to you.</p><a class="btn" href="mailto:unigrowagency@zohomail.in?subject=Enquiry%20-%20Unigrow%20Agency">Email Us</a><p style="font-size:12px">WhatsApp button can be activated once your business mobile number is added.</p></div></div>
+</div></section>
+</main>
+<footer><div class="wrap footer-row"><div><strong>UNIGROW AGENCY</strong> · Laboratory Consumables</div><div>Quality Supplies. Trusted Results.</div><div>© 2026 Unigrow Agency</div></div></footer>
+<!-- Replace YOURNUMBER with your WhatsApp number including country code, e.g. 919876543210 -->
+<a class="wa" href="https://wa.me/YOURNUMBER" onclick="if(this.href.includes('YOURNUMBER')){alert('Please add your WhatsApp business number in the website HTML first.');return false}" aria-label="WhatsApp enquiry">WhatsApp Enquiry</a>
+</body></html>
